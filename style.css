@@ -27,5 +27,10 @@ body{
     height: 100%;
     border: 3px solid black;
     border-radius: 10px;
-
+ 
+  transition: transform 0.5s ease ;
+  background-image: url('img/img1.webp');
+}
+.rotate {
+  transform: rotateY(180deg);
 }
