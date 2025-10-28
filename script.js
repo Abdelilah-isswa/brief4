@@ -1,10 +1,10 @@
 let cards = document.getElementsByClassName("card");
 console.log(cards.length);
 const images = [
-  "img1.webp",
-  "img2.webp",
-  "img3.webp",
-  "img4.webp"
+    "img1.webp",
+    "img2.webp",
+    "img3.webp",
+    "img4.webp"
 ];
 console.log(images[0]);
 for (let i = 0; i < cards.length; i++) {
@@ -12,10 +12,10 @@ for (let i = 0; i < cards.length; i++) {
     cards[i].addEventListener("click", function () {
         clickcounter++;
         if (clickcounter % 2 === 1) {
-            this.style.backgroundImage = "url('img1.webp')";
+            this.style.backgroundImage = "url('img/img2.webp')";
 
         } else {
-            this.style.backgroundImage = "url('logo.jpg')";
+            this.style.backgroundImage = "url('img/img4.webp')";
 
         }
         console.log(1);

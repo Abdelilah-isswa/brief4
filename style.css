@@ -29,7 +29,7 @@ body{
     border-radius: 10px;
  
   transition: transform 0.5s ease ;
-  background-image: url('img/img1.webp');
+  background-image: url('img/img2.webp');
 }
 .rotate {
   transform: rotateY(180deg);
