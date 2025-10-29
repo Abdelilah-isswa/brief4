@@ -1,36 +1,110 @@
-*{
+  /* body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+  }
+  #game {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-gap: 10px;
+  }
+  .card {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: white;
+    font-size: 50px;
+    border-radius: 8px;
+    transition: transform 0.5s;
+    user-select: none;
+    position: relative;
+    perspective: 1000px;
+  }
+  .card-inner {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.5s;
+  }
+  .card.flipped .card-inner {
+    transform: rotateY(180deg);
+  }
+  .card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .card-front {
+    background-color: #3498db;
+  }
+  .card-back {
+    background-color: #2ecc71;
+    transform: rotateY(180deg);
+    font-size: 40px;
+  }
+  #scoreboard {
+    margin-bottom: 20px;
+  }
+  #victory {
+    margin-top: 20px;
+    font-size: 24px;
+    color: #e74c3c;
+    display: none;
+  } */
+   *{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 
-}
-body{
-    background-color: lightcoral;
+   }
+   body{
+
+    background-color: aquamarine;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
     height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.cardholder{
-    background-color: aqua;
-    height: 80%;
-    width: 80%;
-    display: grid;
+
+   }
+   .container{
+    background-color: lawngreen;
+    height: 500px;
+    width: 300px;
+      display: grid;
     grid-template-columns: repeat(3,1fr);
     grid-template-rows: repeat(2,1fr);
-    align-items: center;
     gap: 10px;
-    padding: 10px;
-}
-.card{
-    background-color: blueviolet;
-    height: 100%;
-    border: 3px solid black;
-    border-radius: 10px;
- 
-  transition: transform 0.5s ease ;
-  background-image: url('img/img2.webp');
-}
-.rotate {
-  transform: rotateY(180deg);
+
+   }
+   .son{
+    background: url(img/logo.jpg);
+    background-size: cover;
+    border: 2px solid ;
+     transition: transform 0.5s;
+   }
+   .bg-rot{
+    
+    transform: rotateY(180deg); 
+   }
+   .card {
+  width: 100px;
+  height: 100px;
+  background: gray;
+  display: inline-block;
+  margin: 10px;
+  cursor: pointer;
+  background-size: cover;
 }

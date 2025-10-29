@@ -1,27 +1,61 @@
-let cards = document.getElementsByClassName("card");
-console.log(cards.length);
+
 const images = [
-    "img1.webp",
-    "img2.webp",
-    "img3.webp",
-    "img4.webp"
+    "img/img1.webp",
+    "img/img1.webp",
+    "img/img2.webp",
+    "img/img2.webp",
+    "img/img3.webp",
+    "img/img3.webp"
 ];
-console.log(images[0]);
-for (let i = 0; i < cards.length; i++) {
-    let clickcounter = 0;
-    cards[i].addEventListener("click", function () {
-        clickcounter++;
-        if (clickcounter % 2 === 1) {
-            this.style.backgroundImage = "url('img/img2.webp')";
 
-        } else {
-            this.style.backgroundImage = "url('img/img4.webp')";
 
+function shuffle(array) {
+    return array.sort(() => Math.random() - 0.5);
+ }
+
+
+const shuffledImages = shuffle(images);
+
+let cards = document.querySelectorAll(".son");
+let firstCard = null;
+ let secondCard = null;
+  let lockBoard = false;
+
+cards.forEach((card, index) => {
+    card.dataset.image = shuffledImages[index]; 
+    console.log(cards)
+
+    card.addEventListener("click", () => {
+      
+        card.style.background = `url('${card.dataset.image}')`;
+         card.classList.add("bg-rot"); 
+
+        if (!firstCard) {
+      firstCard = card;
+            return;
         }
-        console.log(1);
 
-        this.classList.toggle("rotate");
-    })
+        secondCard = card;
+        lockBoard = true;
 
-}
+       
+        if (firstCard.dataset.image === secondCard.dataset.image) {
+        firstCard = null;
+            secondCard = null;
+          lockBoard = false;
+        } else {
+            
+            setTimeout(() => {
+                firstCard.style.background = "";
+                secondCard.style.background = "";
+                firstCard.classList.remove("bg-rot");
+                secondCard.classList.remove("bg-rot");
+    firstCard = null;
+                secondCard = null;
+                lockBoard = false;
+            }, 1000);
+        }
+    });
+});
+
 
